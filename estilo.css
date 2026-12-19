@@ -112,6 +112,9 @@ section{padding:110px 0}
 .tipo{background:#333;border:1px solid #4a4a4a;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .tipo img{aspect-ratio:1400/786;object-fit:cover}
 .tipo div{padding:20px 22px 24px}
+.tipo-render{position:relative;margin:0;border-top:1px solid #4a4a4a}
+.tipo .tipo-render img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.tipo-render figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:600;color:#fff;background:rgba(30,30,30,.55);padding:4px 10px;border-radius:999px;letter-spacing:.02em}
 .tipo h3{margin:0;font-weight:600;font-size:20px;color:#fff}
 .tipo .m2{font-size:34px;font-weight:700;color:var(--durazno);line-height:1.1;margin:6px 0 4px}
 .tipo .m2 small{font-size:16px;font-weight:500}
